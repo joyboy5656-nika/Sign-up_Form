@@ -8,7 +8,7 @@
   --bg: white;
   --color: black;
   --btn: #596d48;
-  --input-border: #e5e7eb;
+  --input-border: black;
 }
 :root.dark {
   --bg: #0d0d0d;
@@ -56,8 +56,8 @@ body {
   border-radius: 10px;
   box-shadow: 0px 0px 8px 3px var(--btn);
   cursor: pointer;
-  width: 50px;
-  height: 50px;
+  width: 38px;
+  height: 38px;
   z-index: 1;
   background-color: var(--bg);
 }
@@ -119,4 +119,7 @@ fieldset {
 a{
   color:var(--btn);
   text-decoration: none;
+}
+#float{
+  color: green;
 }

@@ -83,6 +83,7 @@ body {
   box-sizing: content-box;
   width: clamp(250px, 50vw, 600px);
   padding: 4px;
+  margin-bottom: 10px;
 }
 .input:focus,
 .input:hover {
@@ -112,6 +113,7 @@ body {
 fieldset {
   display: flex;
   flex-direction: column;
+  width:calc(clamp(250px, 50vw, 600px) + 10px);
 }
 a{
   color:var(--btn);
